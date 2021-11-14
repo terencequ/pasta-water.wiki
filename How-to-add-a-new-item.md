@@ -16,8 +16,8 @@ The main data table for items is stored in the content path **Content/PastaWater
 
 ## Defining a new item
 The structure in the data table is defined by the struct **FItem**, which currently holds these properties:
-- 1. Id
-- 2. Name
-- 3. Max Stack Quantity
+- Id : String id of an item. This will be matched against the item's texture and blueprint.
+- Name : Display name of an item. This will be the item's name in the player inventory.
+- Max Stack Quantity : Max stack quantity. Determines how much of an item can exist in a single item stack.6
 
 ![image](https://user-images.githubusercontent.com/77520670/141670273-86176ba5-891f-429a-ad2f-977ca299ac48.png)
