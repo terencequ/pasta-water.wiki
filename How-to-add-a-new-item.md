@@ -2,7 +2,7 @@
 There are several steps to adding an item to Pasta Water.
 1. Define the item data
 2. Define the item texture
-3. Define the item interactable
+3. Define the item blueprint
 
 # 1. Define the item data
 ## Item definitions data table
